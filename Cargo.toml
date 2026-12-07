@@ -43,7 +43,7 @@ features = [
 ]
 
 [dependencies.serde_json]
-version = "1.0.140"
+version = "1.0.157"
 
 [dependencies.log]
 version = "0.4.22"
