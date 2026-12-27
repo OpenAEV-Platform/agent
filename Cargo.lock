@@ -2503,9 +2503,9 @@ dependencies = [
 
 [[package]]
 name = "windows-service-detector"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4a62c02c27217ae9af9134435ffe161a0edf22989ea59ff8b65efeee96e4067a"
+checksum = "c7ce6a12ce6f1c2b68ee22d17dbeeb221fbf5c94462f7f1fcfa0ddd305c47fb0"
 dependencies = [
  "windows",
 ]
